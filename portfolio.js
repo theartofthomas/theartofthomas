@@ -136,5 +136,4 @@ function route(){
   window.scrollTo(0,0);
 }
 window.addEventListener("hashchange",route);
-$("#year").textContent=new Date().getFullYear();
 route();
