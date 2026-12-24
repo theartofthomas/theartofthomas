@@ -804,7 +804,7 @@ const collections=[
       }
     ],
     "cover": "assets/projects/neither-3241.webp",
-    "coverZoom": 1.05,
-    "coverPosition": "center"
+    "coverZoom": 2.36,
+    "coverPosition": "9% center"
   }
 ];
