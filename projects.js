@@ -803,8 +803,8 @@ const collections=[
         "height": 1800
       }
     ],
-    "cover": "assets/projects/neither-3791.webp",
-    "coverZoom": 2.35,
+    "cover": "assets/projects/neither-3241.webp",
+    "coverZoom": 1.05,
     "coverPosition": "center"
   }
 ];
