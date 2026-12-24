@@ -785,7 +785,7 @@ const collections=[
         "instagram": "theartofthomas"
       }
     ],
-    "featured": true,
+    "featured": false,
     "photos": [
       {
         "src": "assets/projects/neither-3791.webp",
