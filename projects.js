@@ -208,6 +208,11 @@ const collections=[
         "src": "assets/projects/13.webp",
         "width": 1200,
         "height": 1800
+      },
+      {
+        "src": "assets/projects/71.webp",
+        "width": 1200,
+        "height": 1800
       }
     ],
     "cover": "assets/projects/13.webp",
@@ -314,11 +319,6 @@ const collections=[
       },
       {
         "src": "assets/projects/72.webp",
-        "width": 1200,
-        "height": 1800
-      },
-      {
-        "src": "assets/projects/71.webp",
         "width": 1200,
         "height": 1800
       }
