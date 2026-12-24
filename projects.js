@@ -763,5 +763,48 @@ const collections=[
     "cover": "assets/projects/28.webp",
     "coverZoom": 1,
     "coverPosition": "center 48%"
+  },
+  {
+    "id": "neither-here-nor-there",
+    "name": "Neither Here Nor There",
+    "type": "Styling & photography",
+    "filters": [
+      "styling",
+      "photography"
+    ],
+    "date": "2026-11-28",
+    "credits": [
+      {
+        "label": "Photography",
+        "name": "Joshua Thomas",
+        "instagram": "theartofthomas"
+      },
+      {
+        "label": "Styling",
+        "name": "Joshua Thomas",
+        "instagram": "theartofthomas"
+      }
+    ],
+    "featured": true,
+    "photos": [
+      {
+        "src": "assets/projects/neither-3791.webp",
+        "width": 1440,
+        "height": 1800
+      },
+      {
+        "src": "assets/projects/neither-3790.webp",
+        "width": 1440,
+        "height": 1800
+      },
+      {
+        "src": "assets/projects/neither-3241.webp",
+        "width": 1440,
+        "height": 1800
+      }
+    ],
+    "cover": "assets/projects/neither-3791.webp",
+    "coverZoom": 2.35,
+    "coverPosition": "center"
   }
 ];
