@@ -120,7 +120,7 @@ function renderProject(c,i){
 }
 function route(){
   const hash=location.hash.replace(/^#/,"")||"home";
-  let view=["home","work","about"].includes(hash)?hash:"home";
+  let view=["home","work","about","contact"].includes(hash)?hash:"home";
   if(lightbox.open)lightbox.close();
   if(hash.startsWith("collection/")){
     const id=hash.split("/")[1];
