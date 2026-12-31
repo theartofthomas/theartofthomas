@@ -10,6 +10,12 @@
 <link rel="stylesheet" href="styling-studies.css?v=1">
 <script defer src="projects.js?v=20261230-2"></script>
 <script defer src="portfolio.js"></script>
+<style>
+.about-portrait{margin:0;width:100%;max-width:520px;justify-self:start}
+.about-portrait img{width:100%;aspect-ratio:4/5;height:auto;object-fit:cover;object-position:44% 50%;display:block}
+.about-portrait figcaption{font-size:11px;letter-spacing:.07em;color:var(--muted);margin-top:12px}
+@media(max-width:800px){.about-portrait{max-width:450px}}
+</style>
 </head>
 <body>
 <header class="site-header">
@@ -46,7 +52,7 @@
   <section id="about" class="view about-view" hidden>
     <div class="section-head"><h1>About<span>.</span></h1></div>
     <div class="about-layout">
-      <div class="about-display"><span>JT.</span><small>ATLANTA / AVAILABLE FOR COLLABORATIONS</small></div>
+      <figure class="about-portrait"><img src="assets/projects/joshua-thomas.webp" alt="Joshua Thomas in a black-and-white studio portrait" width="2048" height="1365"><figcaption>ATLANTA / AVAILABLE FOR COLLABORATIONS</figcaption></figure>
       <div class="about-info">
         <p class="bio">I'm Joshua Thomas, a fashion stylist and visual creative based in Atlanta, Georgia.</p>
         <p>My work spans fashion styling, wardrobe coordination, editorial photography and visual production. I approach each project with an interest in the relationship between clothing, identity and visual storytelling.</p>
