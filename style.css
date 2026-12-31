@@ -182,3 +182,23 @@ h1{font-weight:500;font-size:clamp(49px,7.15vw,115px);line-height:.84;letter-spa
 .contact-links a:hover{color:var(--muted)}
 @media(max-width:800px){.contact-layout{grid-template-columns:minmax(0,1fr);gap:38px}}
 @media(max-width:470px){.site-header{height:auto;grid-template-columns:1fr;gap:10px;padding:17px 0 12px}.site-header nav{justify-content:flex-start;flex-wrap:wrap;gap:clamp(13px,4vw,22px)}.contact-view .section-head{margin-bottom:30px}}
+
+/* Individually art-directed cover framing; original project photos stay untouched. */
+.work-card[href="#collection/kelly"] img{--cover-zoom:2.36!important;--cover-position:60% 50%!important}
+.work-card[href="#collection/aroon"] img{--cover-zoom:2.9!important;--cover-position:32% 50%!important}
+.work-card[href="#collection/neither-here-nor-there"] img{--cover-zoom:2.36!important;--cover-position:9% 44%!important}
+.work-card[href="#collection/martavious"] img{--cover-position:50% 0%!important}
+.panel[href="#collection/aroon"] img{--cover-zoom:2.9!important;--cover-position:36% 50%!important}
+.panel[href="#collection/neither-here-nor-there"] img{--cover-zoom:2.36!important;--cover-position:29% 44%!important}
+.panel[href="#collection/martavious"] img{--cover-position:50% 0%!important}
+/* Give portrait-led covers more vertical context when expanded on wide screens. */
+@media(min-width:801px){
+ .panel[href="#collection/aroon"].active img{--cover-zoom:1.88!important;--cover-position:18% 50%!important}
+ .panel[href="#collection/neither-here-nor-there"].active{flex:5.6 1 0%}
+ .panel[href="#collection/neither-here-nor-there"].active img{--cover-position:9% 37%!important}
+ .panel[href="#collection/martavious"].active{flex:4.5 1 0%}
+}
+@media(max-width:800px){
+ .panel[href="#collection/aroon"].active img{--cover-zoom:2.9!important;--cover-position:32% 50%!important}
+ .panel[href="#collection/neither-here-nor-there"].active img{--cover-position:9% 44%!important}
+}
