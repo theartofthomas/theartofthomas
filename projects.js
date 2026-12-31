@@ -208,11 +208,6 @@ const collections=[
         "src": "assets/projects/13.webp",
         "width": 1200,
         "height": 1800
-      },
-      {
-        "src": "assets/projects/71.webp",
-        "width": 1200,
-        "height": 1800
       }
     ],
     "cover": "assets/projects/13.webp",
@@ -390,7 +385,7 @@ const collections=[
   },
   {
     "id": "sophia",
-    "name": "Sophia",
+    "name": "Softly, Sophia",
     "type": "Styling",
     "filters": [
       "styling",
@@ -419,6 +414,16 @@ const collections=[
       {
         "src": "assets/projects/74.webp",
         "width": 1369,
+        "height": 1800
+      },
+      {
+        "src": "assets/projects/softly-sophia-img_6359.webp",
+        "width": 1200,
+        "height": 1800
+      },
+      {
+        "src": "assets/projects/softly-sophia-img_6360.webp",
+        "width": 1200,
         "height": 1800
       }
     ],
@@ -806,5 +811,169 @@ const collections=[
     "cover": "assets/projects/neither-3241.webp",
     "coverZoom": 2.36,
     "coverPosition": "9% center"
+  },
+  {
+    "id": "the-shape-of-him",
+    "name": "The Shape of Him",
+    "type": "Styling",
+    "filters": [
+      "styling",
+      "editorial"
+    ],
+    "date": "2026-08-04",
+    "credits": [
+      {
+        "label": "Stylist",
+        "name": "Joshua Thomas",
+        "instagram": "theartofthomas"
+      },
+      {
+        "label": "Photographer",
+        "name": "William Upkins",
+        "instagram": "thecreatorwill"
+      }
+    ],
+    "featured": false,
+    "photos": [
+      {
+        "src": "assets/projects/shape-of-him-img_3433.webp",
+        "width": 1255,
+        "height": 1800
+      },
+      {
+        "src": "assets/projects/shape-of-him-img_3435.webp",
+        "width": 1234,
+        "height": 1800
+      },
+      {
+        "src": "assets/projects/shape-of-him-img_3436.webp",
+        "width": 1200,
+        "height": 1800
+      },
+      {
+        "src": "assets/projects/shape-of-him-img_3438.webp",
+        "width": 1200,
+        "height": 1800
+      },
+      {
+        "src": "assets/projects/shape-of-him-img_3439.webp",
+        "width": 1200,
+        "height": 1800
+      },
+      {
+        "src": "assets/projects/shape-of-him-img_3440.webp",
+        "width": 1200,
+        "height": 1800
+      },
+      {
+        "src": "assets/projects/shape-of-him-img_3441.webp",
+        "width": 1200,
+        "height": 1800
+      }
+    ],
+    "cover": "assets/projects/shape-of-him-img_3433.webp",
+    "coverZoom": 1,
+    "coverPosition": "center 12%"
+  },
+  {
+    "id": "out-of-frame",
+    "name": "Out of Frame",
+    "type": "Styling",
+    "filters": [
+      "styling",
+      "editorial"
+    ],
+    "date": "2026-11-14",
+    "credits": [
+      {
+        "label": "Stylist",
+        "name": "Joshua Thomas",
+        "instagram": "theartofthomas"
+      },
+      {
+        "label": "Photographer",
+        "name": "William Upkins",
+        "instagram": "thecreatorwill"
+      }
+    ],
+    "featured": false,
+    "photos": [
+      {
+        "src": "assets/projects/out-of-frame-img_8245.webp",
+        "width": 1350,
+        "height": 1800
+      },
+      {
+        "src": "assets/projects/out-of-frame-img_8243.webp",
+        "width": 1350,
+        "height": 1800
+      },
+      {
+        "src": "assets/projects/out-of-frame-img_8244.webp",
+        "width": 1350,
+        "height": 1800
+      },
+      {
+        "src": "assets/projects/out-of-frame-img_8246.webp",
+        "width": 1350,
+        "height": 1800
+      },
+      {
+        "src": "assets/projects/out-of-frame-img_4020.webp",
+        "width": 1185,
+        "height": 1600
+      }
+    ],
+    "cover": "assets/projects/out-of-frame-img_8245.webp",
+    "coverZoom": 1,
+    "coverPosition": "center 15%"
+  },
+  {
+    "id": "a-study-of-character",
+    "name": "A Study of Character",
+    "type": "Styling",
+    "filters": [
+      "styling",
+      "editorial"
+    ],
+    "date": "2026-11-30",
+    "credits": [
+      {
+        "label": "Stylist",
+        "name": "Joshua Thomas",
+        "instagram": "theartofthomas"
+      },
+      {
+        "label": "Photographer",
+        "name": "William Upkins",
+        "instagram": "thecreatorwill"
+      }
+    ],
+    "featured": false,
+    "photos": [
+      {
+        "src": "assets/projects/study-of-character-dsc07789.webp",
+        "width": 1200,
+        "height": 1800
+      },
+      {
+        "src": "assets/projects/study-of-character-dsc07784.webp",
+        "width": 1200,
+        "height": 1800
+      },
+      {
+        "src": "assets/projects/study-of-character-dsc07899.webp",
+        "width": 1200,
+        "height": 1800
+      },
+      {
+        "src": "assets/projects/study-of-character-dsc07660.webp",
+        "width": 1200,
+        "height": 1800
+      }
+    ],
+    "cover": "assets/projects/study-of-character-dsc07789.webp",
+    "coverZoom": 1,
+    "coverPosition": "center 12%"
   }
 ];
